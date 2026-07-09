@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopEase - E-Commerce Website
 
 A fully responsive, modern e-commerce website built with **HTML5**, **CSS3**, and **Vanilla JavaScript (ES6)**.
@@ -38,3 +39,6 @@ Open `index.html` in any modern web browser. No build tools or server required.
 ## Deployment
 
 Ready for GitHub Pages, Netlify, Vercel, or any static hosting.
+=======
+# webpage
+>>>>>>> b8bbc955d275e83b4eeb2fb82f401f4fc3463072
